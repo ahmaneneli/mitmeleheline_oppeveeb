@@ -1,0 +1,96 @@
+/* navbar */
+#navbar h1 {
+    float: none;
+    text-align: center;
+}
+#navbar ul,
+#navbar ul li {
+    float: none;
+}
+#navbar ul li a {
+   padding: 5px;
+   border-bottom: #444 dotted 1px;
+}
+
+h1 {
+    font-size: 28px;
+}
+
+h2 {
+    font-size: 22px;
+}
+
+/* showcase */
+#showcase {
+    height: 100%;
+}
+#showcase .showcase-content {
+    padding-top: 70px;
+    padding-bottom: 30px;
+}
+
+/* info */
+#info {
+    height: 500px;
+}
+#info .info-img {
+    display: none;
+}
+#info .info-content {
+    float: none;
+    width: 100%;
+    }
+
+ /* about */
+ #about-info .info-left,
+ #about-info .info-right {
+    float: none;
+    width: 100%;
+    }
+#about-info .info-right {
+    margin-top: 30px;
+}
+#about-info .info-left h1 {
+    text-align: center;
+}
+
+/* contact-info */
+#contact-form h1,
+#contact-form p {
+    text-align: center;
+}
+#contact-info .box {
+    float: none;
+    width: 100%;
+    border-bottom: #444 dotted 1px;
+}
+#contact-info .box:last-child {
+    border-bottom: none;
+}
+
+
+.container {
+    padding: 0 10px;
+ }
+
+/* features */
+ #features .box {
+    float: none;
+    width: 100%;
+ }   
+
+ section {
+ margin-bottom: 20px;
+}
+
+.btn {
+    width: 100%;
+    padding: 15px;
+    font-size: 20px;
+}
+ 
+p {
+    font-size: 16px;
+    line-height: 1.6em;
+}
+
